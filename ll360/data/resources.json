@@ -1,0 +1,137 @@
+[
+    {
+        "id": 1,
+        "title": "The Science of Well-Being",
+        "category": "Personal Development",
+        "provider": "Yale University",
+        "description": "An introductory course exploring happiness, habits and evidence-based approaches to personal well-being.",
+        "url": "https://www.coursera.org/learn/the-science-of-well-being",
+        "format": "Online course"
+    },
+    {
+        "id": 2,
+        "title": "Life Skills Education",
+        "category": "Personal Development",
+        "provider": "UNICEF",
+        "description": "Resources that support critical thinking, communication, decision-making and positive life skills.",
+        "url": "https://www.unicef.org/",
+        "format": "Learning resources"
+    },
+    {
+        "id": 3,
+        "title": "Developing Leadership Skills",
+        "category": "Personal Development",
+        "provider": "OpenLearn",
+        "description": "Explore leadership, teamwork and the personal qualities that support effective leadership.",
+        "url": "https://www.open.edu/openlearn/",
+        "format": "Online learning"
+    },
+    {
+        "id": 4,
+        "title": "Emotional Intelligence",
+        "category": "Personal Development",
+        "provider": "Greater Good Science Center",
+        "description": "Articles and learning materials on emotional awareness, empathy and healthy relationships.",
+        "url": "https://greatergood.berkeley.edu/",
+        "format": "Articles and guides"
+    },
+    {
+        "id": 5,
+        "title": "The Bible Project",
+        "category": "Spiritual Development",
+        "provider": "BibleProject",
+        "description": "Free videos and study materials that explore biblical themes, books and teachings.",
+        "url": "https://bibleproject.com/",
+        "format": "Videos and study resources"
+    },
+    {
+        "id": 6,
+        "title": "Come, Follow Me",
+        "category": "Spiritual Development",
+        "provider": "The Church of Jesus Christ of Latter-day Saints",
+        "description": "Scripture study resources intended to support personal and family gospel learning.",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me",
+        "format": "Study guide"
+    },
+    {
+        "id": 7,
+        "title": "Bible Study Tools",
+        "category": "Spiritual Development",
+        "provider": "Bible Gateway",
+        "description": "Access Bible translations, reading plans and study tools for personal scripture study.",
+        "url": "https://www.biblegateway.com/",
+        "format": "Online reference"
+    },
+    {
+        "id": 8,
+        "title": "Self-Reliance Resources",
+        "category": "Spiritual Development",
+        "provider": "The Church of Jesus Christ of Latter-day Saints",
+        "description": "Faith-based learning materials covering personal growth, resilience and practical self-reliance.",
+        "url": "https://www.churchofjesuschrist.org/self-reliance",
+        "format": "Guides and courses"
+    },
+    {
+        "id": 9,
+        "title": "Parenting and Family Resources",
+        "category": "Social and Family Development",
+        "provider": "UNICEF Parenting",
+        "description": "Practical information on child development, parenting and supportive family relationships.",
+        "url": "https://www.unicef.org/parenting",
+        "format": "Articles and guides"
+    },
+    {
+        "id": 10,
+        "title": "Positive Relationships",
+        "category": "Social and Family Development",
+        "provider": "Greater Good Science Center",
+        "description": "Research-informed resources on empathy, connection, kindness and building stronger relationships.",
+        "url": "https://greatergood.berkeley.edu/",
+        "format": "Articles and guides"
+    },
+    {
+        "id": 11,
+        "title": "Youth and Community Development",
+        "category": "Social and Family Development",
+        "provider": "UN Youth",
+        "description": "Information on youth participation, development and meaningful contributions to society.",
+        "url": "https://www.un.org/development/desa/youth/",
+        "format": "Reports and resources"
+    },
+    {
+        "id": 12,
+        "title": "Financial Literacy Resources",
+        "category": "Economic and Practical Self-Reliance",
+        "provider": "Bank of Ghana",
+        "description": "Financial education and consumer information to support informed financial decisions.",
+        "url": "https://www.bog.gov.gh/",
+        "format": "Guides and information"
+    },
+    {
+        "id": 13,
+        "title": "Skills for Youth Employment",
+        "category": "Economic and Practical Self-Reliance",
+        "provider": "International Labour Organization",
+        "description": "Resources on skills development, employment and improving opportunities for young people.",
+        "url": "https://www.ilo.org/",
+        "format": "Reports and guides"
+    },
+    {
+        "id": 14,
+        "title": "Entrepreneurship and Business Support",
+        "category": "Economic and Practical Self-Reliance",
+        "provider": "Ghana Enterprises Agency",
+        "description": "Information on enterprise development, business support and entrepreneurship opportunities in Ghana.",
+        "url": "https://gea.gov.gh/",
+        "format": "Business resources"
+    },
+    {
+        "id": 15,
+        "title": "Education and Employment Self-Reliance",
+        "category": "Economic and Practical Self-Reliance",
+        "provider": "The Church of Jesus Christ of Latter-day Saints",
+        "description": "Learning materials and guidance on education, employment and practical self-reliance.",
+        "url": "https://www.churchofjesuschrist.org/self-reliance",
+        "format": "Guides and courses"
+    }
+]
