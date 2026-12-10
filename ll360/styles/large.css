@@ -128,3 +128,20 @@
         grid-template-columns: repeat(4, 1fr);
     }
 }
+
+/* Contact Cards - Desktop Layout */
+
+@media screen and (min-width: 768px) {
+    .contact-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+
+    .contact-section {
+        padding: 5rem 0;
+    }
+
+    .contact-card {
+        padding: 2.5rem 1.5rem;
+    }
+}
