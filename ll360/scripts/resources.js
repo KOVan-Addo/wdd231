@@ -1,10 +1,21 @@
 
 const resourceContainer = document.querySelector("#resource-list");
 
-let savedResources = JSON.parse(
-    localStorage.getItem("ll360-saved-resources") || "[]"
-);
+function getSavedResources() {
+    try {
+        const saved = JSON.parse(
+            localStorage.getItem("ll360-saved-resources") || "[]"
+        );
 
+        return Array.isArray(saved) ? saved : [];
+
+    } catch (error) {
+        console.warn("Could not read saved resources:", error);
+        return [];
+    }
+}
+
+let savedResources = getSavedResources();
 let allResources = [];
 
 export async function loadResources() {
