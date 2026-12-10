@@ -807,3 +807,23 @@ button:focus-visible {
 .contact-card a:focus {
     color: #842044;
 }
+
+/* Individual Page Hero Backgrounds */
+
+.about-hero {
+    background-image:
+        linear-gradient(rgba(41, 41, 41, 0.68), rgba(41, 41, 41, 0.68)),
+        url("../images/meeting.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.get-involved-hero {
+    background-image:
+        linear-gradient(rgba(41, 41, 41, 0.68), rgba(41, 41, 41, 0.68)),
+        url("../images/get-involved.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}

@@ -10,31 +10,28 @@
         content="Life Lived 360 is a Ghana-based nonprofit empowering young men towards holistic self-reliance and meaningful contributions to their families and communities.">
     <meta name="author" content="Kelvin O. Van-Addo">
 
-    <!-- Open Graph metadata -->
     <meta property="og:title" content="Life Lived 360 | A 360 Transformation, One Life at a Time">
     <meta property="og:description"
         content="Discover how Life Lived 360 supports personal growth, self-reliance and community transformation.">
     <meta property="og:type" content="website">
+    <meta property="og:image" content="https://kovan-addo.github.io/wdd231/ll360/images/hero.jpg">
+    <meta property="og:url" content="https://kovan-addo.github.io/wdd231/ll360/index.html">
 
-    <!-- Favicon -->
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap"
         rel="stylesheet">
 
-    <!-- Stylesheets -->
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/large.css">
 
-    <!-- JavaScript -->
     <script src="scripts/navigation.js" defer></script>
     <script src="scripts/date.js" defer></script>
-    <script src="scripts/main.js" type="module"></script>
+    <script type="module" src="scripts/main.js"></script>
 </head>
 
 <body>
@@ -42,8 +39,6 @@
         <div class="header-container">
             <a class="site-logo" href="index.html" aria-label="Life Lived 360 home">
                 <img src="images/ll360-logo.jpg" alt="Life Lived 360 logo">
-            </a>
-
             </a>
 
             <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false"
@@ -110,33 +105,22 @@
             <div class="pillar-grid">
                 <article class="pillar-card">
                     <h3>Personal Development</h3>
-                    <p>
-                        Building character, discipline, confidence, resilience
-                        and leadership.
-                    </p>
+                    <p>Building character, discipline, confidence, resilience and leadership.</p>
                 </article>
 
                 <article class="pillar-card">
                     <h3>Spiritual Development</h3>
-                    <p>
-                        Nurturing faith, values, purpose, service and spiritual
-                        maturity.
-                    </p>
+                    <p>Nurturing faith, values, purpose, service and spiritual maturity.</p>
                 </article>
 
                 <article class="pillar-card">
                     <h3>Social and Family Development</h3>
-                    <p>
-                        Strengthening relationships, responsibility,
-                        family life and community participation.
-                    </p>
+                    <p>Strengthening relationships, responsibility, family life and community participation.</p>
                 </article>
 
                 <article class="pillar-card">
                     <h3>Economic and Practical Self-Reliance</h3>
-                    <p>
-                        Supporting education, employability, financial literacy,
-                        entrepreneurship and practical skills.
+                    <p>Supporting education, employability, financial literacy, entrepreneurship and practical skills.
                     </p>
                 </article>
             </div>
@@ -158,7 +142,9 @@
                 <p class="loading-message">Our resource collection is being prepared.</p>
             </div>
 
-            <a href="about.html#resources" class="text-link">Explore our approach to learning</a>
+            <a href="about.html#resources" class="text-link">
+                Explore our approach to learning
+            </a>
         </section>
 
         <!-- Impact -->
@@ -238,6 +224,16 @@
                 <a href="get-involved.html" class="button button-primary">Get Involved</a>
             </div>
         </section>
+
+        <!-- Resource Details Modal -->
+        <dialog id="resource-dialog" class="resource-dialog" aria-labelledby="dialog-title">
+            <div class="dialog-content">
+                <button class="dialog-close" type="button" aria-label="Close resource details">
+                    &times;
+                </button>
+                <div id="dialog-details"></div>
+            </div>
+        </dialog>
     </main>
 
     <footer class="site-footer">
@@ -245,10 +241,7 @@
             <div class="footer-about">
                 <a class="footer-logo" href="index.html">Life Lived 360</a>
                 <p>A 360 Transformation, One Life at a Time.</p>
-                <p>
-                    Empowering lives through personal growth, self-reliance
-                    and service.
-                </p>
+                <p>Empowering lives through personal growth, self-reliance and service.</p>
             </div>
 
             <div class="footer-links">

@@ -7,11 +7,12 @@ let savedResources = JSON.parse(
 
 let allResources = [];
 
-async function loadResources() {
+export async function loadResources() {
     if (!resourceContainer) return;
 
     try {
-        const response = await fetch("data/resources.json");
+        const resourceURL = new URL("../data/resources.json", import.meta.url);
+        const response = await fetch(resourceURL);
 
         if (!response.ok) {
             throw new Error(`Unable to load resources: ${response.status}`);
@@ -21,7 +22,7 @@ async function loadResources() {
 
         createResourceControls();
         displayResources(allResources);
-        createResourceDialog();
+        initializeResourceDialog();
 
     } catch (error) {
         resourceContainer.innerHTML =
@@ -32,6 +33,8 @@ async function loadResources() {
 }
 
 function createResourceControls() {
+    if (document.querySelector("#resource-filter")) return;
+
     const categories = [...new Set(
         allResources.map((resource) => resource.category)
     )];
@@ -51,17 +54,18 @@ function createResourceControls() {
 
     resourceContainer.before(filterContainer);
 
-    document.querySelector("#resource-filter").addEventListener("change", (event) => {
-        const selectedCategory = event.target.value;
+    document.querySelector("#resource-filter")
+        .addEventListener("change", (event) => {
+            const selectedCategory = event.target.value;
 
-        const filteredResources = selectedCategory === "all"
-            ? allResources
-            : allResources.filter((resource) =>
-                resource.category === selectedCategory
-            );
+            const filteredResources = selectedCategory === "all"
+                ? allResources
+                : allResources.filter((resource) =>
+                    resource.category === selectedCategory
+                );
 
-        displayResources(filteredResources);
-    });
+            displayResources(filteredResources);
+        });
 }
 
 function displayResources(resources) {
@@ -91,38 +95,36 @@ function displayResources(resources) {
         `;
     }).join("");
 
-    resourceContainer.querySelectorAll(".details-button").forEach((button) => {
-        button.addEventListener("click", () => {
-            showResourceDetails(Number(button.dataset.id));
+    resourceContainer.querySelectorAll(".details-button")
+        .forEach((button) => {
+            button.addEventListener("click", () => {
+                showResourceDetails(Number(button.dataset.id));
+            });
         });
-    });
 
-    resourceContainer.querySelectorAll(".save-button").forEach((button) => {
-        button.addEventListener("click", () => {
-            toggleSavedResource(Number(button.dataset.id));
+    resourceContainer.querySelectorAll(".save-button")
+        .forEach((button) => {
+            button.addEventListener("click", () => {
+                toggleSavedResource(Number(button.dataset.id));
+            });
         });
-    });
 }
 
-function createResourceDialog() {
-    if (document.querySelector("#resource-dialog")) return;
+function initializeResourceDialog() {
+    const dialog = document.querySelector("#resource-dialog");
 
-    const dialog = document.createElement("dialog");
-    dialog.id = "resource-dialog";
-    dialog.className = "resource-dialog";
+    if (!dialog) {
+        console.error("Resource dialog was not found in index.html.");
+        return;
+    }
 
-    dialog.innerHTML = `
-        <div class="dialog-content">
-            <button class="dialog-close" aria-label="Close dialog">&times;</button>
-            <div id="dialog-details"></div>
-        </div>
-    `;
+    const closeButton = dialog.querySelector(".dialog-close");
 
-    document.body.append(dialog);
-
-    dialog.querySelector(".dialog-close").addEventListener("click", () => {
-        dialog.close();
-    });
+    if (closeButton) {
+        closeButton.addEventListener("click", () => {
+            dialog.close();
+        });
+    }
 
     dialog.addEventListener("click", (event) => {
         if (event.target === dialog) {
@@ -139,9 +141,11 @@ function showResourceDetails(id) {
     const dialog = document.querySelector("#resource-dialog");
     const details = document.querySelector("#dialog-details");
 
+    if (!dialog || !details) return;
+
     details.innerHTML = `
         <p class="resource-category">${resource.category}</p>
-        <h2>${resource.title}</h2>
+        <h2 id="dialog-title">${resource.title}</h2>
         <p>${resource.description}</p>
         <p><strong>Provider:</strong> ${resource.provider}</p>
         <p><strong>Format:</strong> ${resource.format}</p>
@@ -178,5 +182,3 @@ function toggleSavedResource(id) {
 
     displayResources(filteredResources);
 }
-
-loadResources();
