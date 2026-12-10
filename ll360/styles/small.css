@@ -812,10 +812,10 @@ button:focus-visible {
 
 .about-hero {
     background-image:
-        linear-gradient(rgba(41, 41, 41, 0.68), rgba(41, 41, 41, 0.68)),
+        linear-gradient(rgba(41, 41, 41, 0.55), rgba(41, 41, 41, 0.55)),
         url("../images/meeting.jpg");
-    background-position: center;
     background-size: cover;
+    background-position: center 45%;
     background-repeat: no-repeat;
 }
 
